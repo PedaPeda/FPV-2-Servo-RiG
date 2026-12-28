@@ -5,6 +5,8 @@
 Schwenk-Neige-Rig ohne Stützen: Handy als Headtracker oder Roboterauge, das dich ansieht.
 Support-free pan-tilt rig: use your phone as a head tracker, or turn it into a robotic eye that looks at you.
 
+🖨️ **[MakerWorld: FPV Servo Rig & Robotic Eye](https://makerworld.com/de/models/3950522-fpv-servo-rig-robotic-eye#profileId-4601280)**
+
 **[🇩🇪 Deutsch](#-deutsch)** · **[🇬🇧 English](#-english)**
 
 ---
@@ -59,7 +61,7 @@ PETG, 0,4-mm-Düse, Stützen bei allen Teilen **aus**. Alle Teile liegen schon r
 ### Software aufspielen
 
 1. In der Arduino IDE im Boardverwalter „esp32“ von Espressif installieren, Version 3.3.x.
-2. `FPV_Servo_Rig.ino` öffnen, oder `Robotic_Eye.zip` entpacken und `Robotic_Eye.ino` öffnen.
+2. Dieses Repo über **Code → Download ZIP** herunterladen und entpacken. Dann [`FPV_Servo_Rig/FPV_Servo_Rig.ino`](FPV_Servo_Rig/FPV_Servo_Rig.ino) oder [`Robotic_Eye/Robotic_Eye.ino`](Robotic_Eye/Robotic_Eye.ino) öffnen. Bei Robotic Eye müssen alle Dateien im Ordner zusammenbleiben.
 3. Oben im Sketch ein eigenes WLAN-Passwort eintragen, mindestens 8 Zeichen.
 4. Unter „Werkzeuge“ einstellen: Board **ESP32S3 Dev Module**, USB CDC On Boot **Disabled**, Partition Scheme **Huge APP**, PSRAM **OPI PSRAM** (für Robotic Eye nötig).
 5. Hochladen. Bei „Wrong boot mode“: BOOT gedrückt halten, kurz RST drücken, hochladen und BOOT erst loslassen, wenn das Schreiben beginnt. Danach einmal RST drücken.
@@ -87,7 +89,7 @@ Bewegt sich etwas falsch herum, kehrst du die Achse in der App um. Bei Robotic E
 - Getestet mit einem iPhone und Safari. Android ist nicht getestet.
 - Robotic Eye braucht halbwegs gutes Licht. Es speichert keine Bilder und erkennt nicht, wer jemand ist.
 - In Robotic Eye steckt der Headtracker mit drin: „Mit Handy steuern“.
-- Die Gesichtserkennung nutzt [„pico“ von Nenad Markuš](https://github.com/nenadmarkus/pico) (MIT-Lizenz). Der Lizenztext liegt in `gesicht_daten.h`.
+- Die Gesichtserkennung nutzt [„pico“ von Nenad Markuš](https://github.com/nenadmarkus/pico) (MIT-Lizenz). Der Lizenztext liegt in [`gesicht_daten.h`](Robotic_Eye/gesicht_daten.h).
 - Konstruktion und Software sind mit Hilfe von KI (Claude) entstanden, gedruckt und getestet habe ich sie selbst.
 
 ---
@@ -142,7 +144,7 @@ PETG, 0.4 mm nozzle, supports **off** for every part. All parts are already orie
 ### Uploading the software
 
 1. In the Arduino IDE, install "esp32" by Espressif in the Boards Manager, version 3.3.x.
-2. Open `FPV_Servo_Rig.ino`, or unzip `Robotic_Eye.zip` and open `Robotic_Eye.ino`.
+2. Download this repo via **Code → Download ZIP** and unzip it. Then open [`FPV_Servo_Rig/FPV_Servo_Rig.ino`](FPV_Servo_Rig/FPV_Servo_Rig.ino) or [`Robotic_Eye/Robotic_Eye.ino`](Robotic_Eye/Robotic_Eye.ino). For Robotic Eye, keep all files in the folder together.
 3. Set your own Wi-Fi password at the top of the sketch, at least 8 characters.
 4. Under "Tools", select: Board **ESP32S3 Dev Module**, USB CDC On Boot **Disabled**, Partition Scheme **Huge APP**, PSRAM **OPI PSRAM** (required for Robotic Eye).
 5. Upload. If you see "Wrong boot mode": hold BOOT, briefly press RST, start the upload and release BOOT once writing begins. Then press RST once.
@@ -170,5 +172,5 @@ If something moves the wrong way, reverse that axis in the app. In Robotic Eye y
 - Tested with an iPhone and Safari. Android has not been tested.
 - Robotic Eye needs reasonably good light. It stores no images and does not recognize who someone is.
 - Robotic Eye includes the head tracker as well: "Steer with phone".
-- Face detection uses ["pico" by Nenad Markuš](https://github.com/nenadmarkus/pico) (MIT License). The license text is in `gesicht_daten.h`.
+- Face detection uses ["pico" by Nenad Markuš](https://github.com/nenadmarkus/pico) (MIT License). The license text is in [`gesicht_daten.h`](Robotic_Eye/gesicht_daten.h).
 - The design and software were created with the help of AI (Claude). I printed and tested them myself.
