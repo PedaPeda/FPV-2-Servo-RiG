@@ -20,12 +20,12 @@ Beide laufen auf einem einzigen ESP32-S3. Er macht ein eigenes WLAN auf und zeig
 
 ### Druckteile
 
-| Teil | Wände | Füllung |
-| --- | --- | --- |
-| 01 Sockel | 3 | 20 % |
-| 02 Drehteller mit Gabel | 5 | 100 % |
-| 03 Adapterplatte | 4 | 40 % |
-| 04 ESP32-Halter (optional) | 4 | 40 % |
+| Teil | Wände | Füllung | Dateien |
+| --- | --- | --- | --- |
+| 01 Sockel | 3 | 20 % | [STL](stl/01_Base_Sockel.stl) · [STEP](step/01_Base_Sockel.step) |
+| 02 Drehteller mit Gabel | 5 | 100 % | [STL](stl/02_Turntable_Drehteller.stl) · [STEP](step/02_Turntable_Drehteller.step) |
+| 03 Adapterplatte | 4 | 40 % | [STL](stl/03_Adapter_Plate_Adapterplatte.stl) · [STEP](step/03_Adapter_Plate_Adapterplatte.step) |
+| 04 ESP32-Halter (optional) | 4 | 40 % | [STL](stl/04_ESP32_Holder_Halter.stl) · [STEP](step/04_ESP32_Holder_Halter.step) |
 
 PETG, 0,4-mm-Düse, Stützen bei allen Teilen **aus**. Alle Teile liegen schon richtig auf dem Druckbett.
 
@@ -103,12 +103,12 @@ Both run on a single ESP32-S3. It opens its own Wi-Fi and serves the app as a we
 
 ### Printed parts
 
-| Part | Walls | Infill |
-| --- | --- | --- |
-| 01 Base | 3 | 20% |
-| 02 Turntable with fork | 5 | 100% |
-| 03 Adapter plate | 4 | 40% |
-| 04 ESP32 holder (optional) | 4 | 40% |
+| Part | Walls | Infill | Files |
+| --- | --- | --- | --- |
+| 01 Base | 3 | 20% | [STL](stl/01_Base_Sockel.stl) · [STEP](step/01_Base_Sockel.step) |
+| 02 Turntable with fork | 5 | 100% | [STL](stl/02_Turntable_Drehteller.stl) · [STEP](step/02_Turntable_Drehteller.step) |
+| 03 Adapter plate | 4 | 40% | [STL](stl/03_Adapter_Plate_Adapterplatte.stl) · [STEP](step/03_Adapter_Plate_Adapterplatte.step) |
+| 04 ESP32 holder (optional) | 4 | 40% | [STL](stl/04_ESP32_Holder_Halter.stl) · [STEP](step/04_ESP32_Holder_Halter.step) |
 
 PETG, 0.4 mm nozzle, supports **off** for every part. All parts are already oriented for printing.
 
