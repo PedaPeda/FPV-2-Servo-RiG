@@ -13,7 +13,8 @@
 //   PSRAM:            "OPI PSRAM"            (noetig / required)
 //   DE: Keine weitere Bibliothek noetig.  EN: No extra library needed.
 //
-// BOARD: ESP32-S3-CAM / ESP32-S3-WROOM CAM N16R8, OV2640
+// BOARD: ESP32-S3-CAM / ESP32-S3-WROOM CAM N16R8
+// KAMERA / CAMERA: OV5640 oder/or OV2640, wird automatisch erkannt / detected automatically
 //
 // ANSCHLUSS / WIRING
 //   5 V  -> Servo rot/red (beide/both) + ESP32 5V
@@ -204,6 +205,8 @@ bool kameraStarten() {
     Serial.println("Kamera startet nicht: Flachkabel pruefen / camera failed: check the ribbon cable");
     return false;
   }
+  const sensor_t *s = esp_camera_sensor_get();
+  if (s) Serial.printf("Kamera / camera: %s\n", s->id.PID == OV5640_PID ? "OV5640" : s->id.PID == OV2640_PID ? "OV2640" : "andere / other");
   return true;
 }
 

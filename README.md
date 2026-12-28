@@ -36,7 +36,7 @@ PETG, 0,4-mm-Düse, Stützen bei allen Teilen **aus**. Alle Teile liegen schon r
 ### Du brauchst
 
 - 2 Servos SG90 mit Hörnern und den kleinen Schrauben aus dem Beutel
-- 1 ESP32-S3-CAM mit OV2640 und 8 MB PSRAM (N16R8). Für den reinen Headtracker geht auch ein ESP32-S3 ohne Kamera
+- 1 ESP32-S3-CAM mit OV5640 (OV2640 geht auch) und 8 MB PSRAM (N16R8). Für den reinen Headtracker geht auch ein ESP32-S3 ohne Kamera
 - 5 V mit mindestens 2 A, zum Beispiel ein BEC oder Netzteil
 - 1 Schraube M3 × 10 mit Stoppmutter für die Drehachse der Platte
 - 2 Schrauben M2 × 8 mit Muttern für das Kreuzhorn (empfohlen)
@@ -119,7 +119,7 @@ PETG, 0.4 mm nozzle, supports **off** for every part. All parts are already orie
 ### What you need
 
 - 2 SG90 servos with their horns and the small screws from the bag
-- 1 ESP32-S3-CAM with OV2640 and 8 MB PSRAM (N16R8). For the head tracker alone, an ESP32-S3 without a camera is enough
+- 1 ESP32-S3-CAM with OV5640 (OV2640 works too) and 8 MB PSRAM (N16R8). For the head tracker alone, an ESP32-S3 without a camera is enough
 - 5 V, at least 2 A, for example from a BEC or a power supply
 - 1 M3 × 10 screw with lock nut for the plate's pivot
 - 2 M2 × 8 screws with nuts for the cross horn (recommended)

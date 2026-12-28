@@ -21,7 +21,7 @@ struct Verhalten {
   float abstandCm = 0;          // vom angesehenen Gesicht
   int aktiv = -1;               // Nummer des angesehenen Gesichts in der letzten Liste
 
-  static constexpr float BRENNWEITE = 153.7f;      // Bildpunkte bei 160 Punkten Breite, OV2640 mit etwa 55 Grad
+  static constexpr float BRENNWEITE = 153.7f;      // OV5640 und/and OV2640, etwa/about 55 Grad/degrees
   static constexpr float GESICHT_CM = 19.0f;       // so breit ist der Rahmen des Gesichtsfinders
   static constexpr uint32_t GEDULD_MS = 900;       // so lange wartet er, wenn der Blick abreisst
   static float cm(float groesse) { return BRENNWEITE * GESICHT_CM / groesse; }
